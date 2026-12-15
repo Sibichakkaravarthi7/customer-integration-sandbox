@@ -1,0 +1,20 @@
+[
+  {
+    "eventId": "event-001",
+    "customerId": "sample-01",
+    "name": "Sample Customer",
+    "email": "customer@example.com"
+  },
+  {
+    "eventId": "event-001",
+    "customerId": "sample-01",
+    "name": "Sample Customer",
+    "email": "customer@example.com"
+  },
+  {
+    "eventId": "event-002",
+    "customerId": "sample-02",
+    "name": "Demo Customer",
+    "email": "demo@example.com"
+  }
+]
